@@ -1,6 +1,6 @@
 # Maintainer release checklist
 
-Internal preparation notes. Do not present the project as a public, installable release until every required item is complete.
+Public release roadmap. This repository is a documentation preview until the remaining source, license, installation, and safety checks are complete.
 
 ## Repository and legal
 
