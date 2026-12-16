@@ -2,7 +2,7 @@
 
 Give a retired Sphero R2-D2 a useful second life as a small desktop companion. This project is an independent controller for safe, sound-and-light responses, spoken commands, and optional alerts from work tools.
 
-It is being prepared by Unknown Shores Studios for a free, community release. This documentation draft does not include the working controller source or an installation package. The working controller is installed on one owner's Mac, so these pages describe the project accurately without pretending that a public installation package is ready.
+Unknown Shores Studios is preparing this as a community project. This repository currently contains a public documentation preview only. It does not include the working controller source or an installation package, and it is not ready to install.
 
 ## What it is intended to do
 
@@ -14,7 +14,7 @@ It is being prepared by Unknown Shores Studios for a free, community release. Th
 
 ## What it does today
 
-The working installation controls one 2017 Sphero R2-D2 over Bluetooth. It has been tested on one Mac with that physical droid. The current controller includes sound and light alerts, a host-side voice listener, bounded event delivery, a manual mute, and persistent human-attention alerts.
+The private working installation controls one 2017 Sphero R2-D2 over Bluetooth. It has been tested on one Mac with that physical droid. It includes sound and light alerts, a host-side voice listener, bounded event delivery, a manual mute, and persistent human-attention alerts. The loud persistent alarm is connected to explicit human-intervention requests. Subscriber, service-offline, and critical-incident feeds are not connected in the current installation.
 
 This is an experimental project, not a ready-to-install public release. The repository does not yet contain the controller source, a clean installer, or a tested multi-droid setup. Studio-specific event connections are not a general integration for other users.
 
@@ -32,7 +32,9 @@ Other Sphero droids may be inexpensive used, but compatibility is not assumed. S
 
 ## Project status
 
-**Status: private development; public release preparation.** We are documenting the existing behavior first. Public installation instructions will be added only after the source is copied into this repository, private Studio settings are removed, and a clean install is tested from the documented steps.
+**Status: public documentation preview.** The controller source, installer, and software license have not been published. The private working installation is not a supported download. Public installation instructions will be added only after the source is reviewed for private Studio settings, the license is selected, and a clean install is tested from the documented steps.
+
+**Reuse:** No software license has been selected. Public visibility does not grant permission to copy, modify, or redistribute this project's materials. Do not treat this preview as a free software release.
 
 ## Documentation
 
