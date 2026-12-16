@@ -20,7 +20,7 @@ This is an experimental project, not a ready-to-install public release. The repo
 
 ## Safety comes first
 
-The desktop profile is stationary. It does not drive, roll, spin the body, or issue a fall command. Sound and light are the default alert channels. Any future movement feature must be separately guarded, documented, and tested on a clear surface before release.
+The body stays planted. The urgent alert can sweep the dome; it does not drive, roll, spin the body, or issue a fall command. Third-leg extension is gated by a safe-surface marker and hardware readbacks. Sound and light remain the default alert channels.
 
 Keep the droid away from desk edges, drinks, pets, and anything it could knock over. See [Safety](docs/SAFETY.md).
 
