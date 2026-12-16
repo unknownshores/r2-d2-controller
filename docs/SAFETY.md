@@ -5,7 +5,7 @@ This controller is designed for a desk. A small droid can still fall, hit a drin
 ## Required default
 
 - Stationary mode is the default.
-- Alerts use verified sounds and lights.
+- Alerts use verified sounds and lights. The urgent alert may also sweep the dome while the body stays planted.
 - No driving, rolling, body spinning, or fall command is allowed.
 - Event text is data, never a command language for the robot.
 - The controller targets the configured droid identity only.
@@ -16,12 +16,12 @@ This controller is designed for a desk. A small droid can still fall, hit a drin
 
 1. Put the droid on a stable, level surface well away from every edge.
 2. Move drinks, cables, pets, and fragile objects out of reach.
-3. Start with sound and light only. Test one alert at a time while watching the droid.
+3. Test one alert at a time while watching the droid. The persistent alarm can move the dome through a wide arc.
 4. Keep the physical droid in sight during any hardware test.
 5. Stop the controller immediately if it moves unexpectedly, disconnects repeatedly, or becomes unusually hot.
 6. Do not run other Bluetooth-control applications at the same time.
 
-The current public release plan does not enable movement. If a future version offers dome or leg gestures, those actions will need separate opt-in controls and physical tests. No movement feature may override the no-driving and no-fall rules.
+The current private controller does not drive or spin the body. It can sweep the dome during an urgent alarm. Third-leg extension stays disabled unless an owner explicitly marks the surface safe and the controller confirms healthy battery and stance readbacks. The public source has not yet been released, so users cannot install or verify these controls from this preview.
 
 ## Emergency stop
 
